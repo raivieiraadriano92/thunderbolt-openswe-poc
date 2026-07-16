@@ -1,5 +1,7 @@
 # Thunderbolt [![CI](https://github.com/thunderbird/thunderbolt/actions/workflows/ci.yml/badge.svg)](https://github.com/thunderbird/thunderbolt/actions/workflows/ci.yml)
 
+This repository is a sandbox fork of thunderbird/thunderbolt used for the THU-696 Open SWE PoC. Not for production use.
+
 **AI You Control: Choose your models. Own your data. Eliminate vendor lock-in.**
 
 ![Thunderbolt Main Dashboard](./docs/screenshots/main.png)
